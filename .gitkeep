@@ -1,0 +1,7 @@
+src/data/.gitkeep
+src/models/.gitkeep
+configs/.gitkeep
+experiments/.gitkeep
+reports/figures/.gitkeep
+app/.gitkeep
+tests/.gitkeep
