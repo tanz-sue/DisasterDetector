@@ -33,7 +33,7 @@ Raw data is not distributed through this repository
 - Streamlit
 
 ## 6. Project Status
-Current stage: Week 1 - Environment setup and preliminary image exploration.4
+Current stage: Week 1 - Environment setup and preliminary image exploration.
 
 ## 7. Reproducibilty 
 Initial exploration is performed in Google Colab.
