@@ -12,10 +12,10 @@ Does combining pre-disaster and post-disaster satellite imagery improve building
 
 - **Source:** DisasterIQ xBD-style sample
 - **Matched image pairs:** 10
-- **Total annotated buildings:** 
-- **Classified building annotations:** 
-- **Currently identified damaged buildings:** 
-- **Initial exploratory scene:
+- **Total annotated buildings:** 1,860
+- **Classified building annotations:** 1,860
+- **Currently identified damaged buildings:** 40
+- **Initial exploratory scene:** mexico-earthquake_00000076
 
 ## Preprocessing Methodology
 
@@ -32,21 +32,25 @@ Does combining pre-disaster and post-disaster satellite imagery improve building
 
 ## Results
 
-- Successful crop pairs: [Fill in]
-- Invalid crops / skipped annotations: [Fill in]
+- Successful crop pairs: 295
+- Invalid crops / skipped annotations: 0
 - Valid matched image pairs: 10
 - Total annotated buildings: 1,860
 - Classified annotations: 1,850
 - Tensor dimensions: `(6, 224, 224)`
-- Damage class distribution: [Fill in]
+- Damage class distribution:
+    - no-damage : 283
+    - minor-damage : 7
+    - major-damage : 4
+    - destroyed : 1
 
 ## Dataset Splitting
 
 A preliminary scene-level train/validation/test split was created using a fixed random seed.
 
-- Training scenes: [Fill in]
-- Validation scenes: [Fill in]
-- Testing scenes: [Fill in]
+- Training scenes: 1
+- Validation scenes: 0
+- Testing scenes: 0
 
 The split was designed for pipeline validation and is not an official xBD benchmark split.
 
